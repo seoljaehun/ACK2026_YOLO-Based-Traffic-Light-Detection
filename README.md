@@ -256,7 +256,6 @@ ACK2026_YOLO-Based-Traffic-Light-Detection/
 ├── tests/                       # 평가 지표 및 열화 변환 테스트
 ├── docs/                        # 코드 맵·검증 문서·참고문헌
 ├── Image_Data/                  # README 설명 이미지
-├── CITATION.cff
 └── README.md
 ```
 
