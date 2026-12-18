@@ -239,8 +239,8 @@ YOLO11n은 세 L3 조건에서 두 지표 모두 수치상 가장 양호했다. 
 
 ```text
 ACK2026_YOLO-Based-Traffic-Light-Detection/
-├── configs/                     # 논문 실험 설정
-├── experiments/                 # 7단계 실험 코드
+├── configs/                     
+├── experiments/                
 │   ├── stage_01_dataset_and_split/
 │   ├── stage_02_model_training/
 │   ├── stage_03_clean_baseline/
@@ -248,14 +248,14 @@ ACK2026_YOLO-Based-Traffic-Light-Detection/
 │   ├── stage_05_temporal_robustness/
 │   ├── stage_06_statistical_validation/
 │   └── stage_07_figures/
-├── src/                         # 공통 Track 구성 및 시간 지표 코드
-├── splits/                      # 주행 경로별 데이터 분할
-├── results/                     # 학습·평가·민감도·통계 검정 결과
-├── figures/                     # 논문 결과 그림
-├── weights/                     # 모델 가중치 관련 자료
-├── tests/                       # 평가 지표 및 열화 변환 테스트
-├── docs/                        # 코드 맵·검증 문서·참고문헌
-├── Image_Data/                  # README 설명 이미지
+├── src/                         
+├── splits/                      
+├── results/                    
+├── figures/                     
+├── weights/                     
+├── tests/                      
+├── docs/                        
+├── Image_Data/                  
 └── README.md
 ```
 
@@ -282,4 +282,4 @@ Seungbeom Choi, **Jaehun Seol**, Donghyun Kim, Jaewon Kim, Junseok Oh, Younggyun
 
 ## References
 
-[Full reference list](docs/REFERENCES.md)
+[Full reference list](docs/reference.md)
